@@ -1,6 +1,6 @@
 # Rossmann Store Sales Forecast — Top 15% Solution
 
-**Walk-forward CV RMSPE: 0.12519** | **Ensemble: 53.6% XGBoost + 46.4% LightGBM**
+**Walk-forward CV RMSPE: 0.12519** | **Ensemble: 53.6% XGBoost + 46.4% LightGBM** | **[🚀 Live Streamlit Dashboard](https://rossmann-sales-forecastt.streamlit.app/)**
 
 ## Key Differentiators
 - **Origin-safe lag features** — No leakage for 6-week horizon (`lag_364`, rolling stats shifted by 42 days)
